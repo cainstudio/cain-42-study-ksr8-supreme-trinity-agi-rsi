@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr8-supreme-trinity-agi-rsi-2026-12-01": {
+   "seal_label": "OMEGA-000001601",
+   "seal_number": 1601,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "f7a41f38b6e528eb13f7c64a948828e60a8241da827d9fa79cd6d5df22803b87",
+   "verifier": "verify_ksr8_offline.py: exit 0 \u00b7 }",
+   "ip_flagged": 0,
+   "decision_id": "fd_9edfd0ca18114164a26c5d2a",
+   "sealed_at": "2026-12-01T21:26:56Z",
+   "bundle": "https://clawx.click/evidence/ksr8-supreme-trinity-agi-rsi-2026-12-01/"
+  }
+ }
+}

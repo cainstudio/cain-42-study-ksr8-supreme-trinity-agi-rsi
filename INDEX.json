@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr8-supreme-trinity-agi-rsi-2026-12-01",
+  "seal": "OMEGA-000001601",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T21:26:56Z",
+  "sealed_merkle_root": "f7a41f38b6e528eb13f7c64a948828e60a8241da827d9fa79cd6d5df22803b87",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ }
+]
